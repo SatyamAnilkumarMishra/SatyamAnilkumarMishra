@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A1128,50:003B46,100:00D2BA&height=200&section=header&text=Satyam%20Anilkumar%20Mishra&fontSize=42&fontColor=ffffff&fontAlignY=40&desc=Backend%20and%20AI%20Systems%20Engineer&descAlignY=62&descAlign=50" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A1128,50:003B46,100:00D2BA&height=200&section=header&text=Satyam%20Anilkumar%20Mishra&fontSize=42&fontColor=ffffff&fontAlignY=40&desc=Aspiring%20Software%20Engineer&descAlignY=62&descAlign=50" width="100%"/>
 </p>
 
 <p align="center">
@@ -9,13 +9,13 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=00D2BA&center=true&vCenter=true&width=560&lines=Backend+%26+AI+Systems+Engineer;Zero-Dependency+MCP+Protocol+Implementer;Distributed+Storage+%26+Linux+Tooling;Open+to+Full-Time+%26+Remote+Roles" alt="Typing Animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=00D2BA&center=true&vCenter=true&width=560&lines=Aspiring+Software+Engineer;Backend+%26+Python+Developer;AI+Systems+%26+MCP+Enthusiast;Open+to+Entry-Level+%26+Remote+Roles" alt="Typing Animation" />
 </p>
 
 <p align="center">
-  Software Engineer based in India building backend services, distributed systems, and practical AI applications.
+  Aspiring Software Engineer based in India, passionate about backend development, Python, and applied AI systems.
   <br>
-  I build from first principles—whether that's zero-dependency protocol servers in Python, distributed storage tooling on Linux, or reliable agent workflows.
+  Focused on strong fundamentals, writing clean code, and building practical projects. Eager to learn, contribute, and grow with an engineering team.
 </p>
 
 ---
