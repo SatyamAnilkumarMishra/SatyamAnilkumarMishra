@@ -66,8 +66,8 @@
   </tr>
   <tr>
     <td width="50%" align="center">
-      <a href="https://github.com/SatyamAnilkumarMishra/SellerSync">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=SatyamAnilkumarMishra&repo=SellerSync&theme=tokyonight&hide_border=true&title_color=00D2BA" alt="SellerSync card" />
+      <a href="https://github.com/SatyamAnilkumarMishra/llm-eval-harness">
+        <img src="https://github-readme-stats.vercel.app/api/pin/?username=SatyamAnilkumarMishra&repo=llm-eval-harness&theme=tokyonight&hide_border=true&title_color=00D2BA" alt="llm-eval-harness card" />
       </a>
     </td>
     <td width="50%" align="center">
@@ -102,10 +102,10 @@
    * Validates cited policy clauses against actual contracts before generating decisions (0% unverified citations).
    * **Stack:** Python, Databricks, Delta Lake, LangGraph, FastAPI, Streamlit, Pytest (51 tests)
 
-3. **[SellerSync](https://github.com/SatyamAnilkumarMishra/SellerSync)** — Dynamic Pricing & Market Intelligence Engine
-   * Full-stack e-commerce repricing platform for Amazon India & Flipkart sellers combining competitor tracking with ML price-demand optimization.
-   * Features Ridge regression and XGBoost models explained via SHAP feature attributions, backed by 75 automated Jest & Pytest test suites.
-   * **Stack:** React 19, TypeScript, Node.js 20, Express, Python FastAPI, XGBoost, SHAP, MongoDB, Docker
+3. **[llm-eval-harness](https://github.com/SatyamAnilkumarMishra/llm-eval-harness)** — Extensible LLM Evaluation & Benchmarking Framework
+   * Framework for benchmarking language models across custom dataset suites, accuracy scoring, and latency profiling.
+   * Features modular evaluator pipelines, multi-model execution adapters, and automated metric tracking.
+   * **Stack:** Python, Pytest, REST APIs, JSON Evaluation Datasets
 
 4. **[eval-harness-mcp](https://github.com/SatyamAnilkumarMishra/mcp)** — Zero-Dependency MCP Server from Scratch
    * Lightweight Model Context Protocol (MCP) server built with Python's standard library (no external SDK).
