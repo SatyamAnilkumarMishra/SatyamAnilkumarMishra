@@ -23,8 +23,8 @@
 ### Tech Stack
 
 - **Languages:** Python, C++, SQL, JavaScript, TypeScript, Bash
-- **Backend & AI:** FastAPI, Model Context Protocol (MCP), LangGraph, LangChain, Evaluation Harnesses, ChromaDB, Pydantic, Pytest
-- **Data & Storage:** Databricks, Delta Lake, PySpark, PostgreSQL, MongoDB, Redis, Lustre FS, iSCSI
+- **Backend & AI:** FastAPI, Model Context Protocol (MCP), LangGraph, LangChain, LangSmith, Evaluation Harnesses, ChromaDB, Pydantic, Pytest
+- **Data & Storage:** Databricks, Snowflake, Delta Lake, PySpark, PostgreSQL, MongoDB, Redis, Lustre FS, iSCSI
 - **Tools:** Linux, Git, GitHub Actions, Docker, Next.js, React, Streamlit
 
 <br>
@@ -50,36 +50,50 @@
     <td width="50%" valign="top">
       <a href="https://github.com/SatyamAnilkumarMishra/career-advisor"><strong>Career Advisor</strong></a><br>
       Parses resumes, finds skill gaps, builds learning roadmaps, and matches jobs. Includes a custom MCP server for AI assistants.<br><br>
-      <code>Python</code> <code>FastAPI</code> <code>Next.js</code> <code>ChromaDB</code>
+      <img src="https://img.shields.io/badge/Python-1a1b27?style=flat&logo=python&logoColor=3776AB" alt="Python" />
+      <img src="https://img.shields.io/badge/FastAPI-1a1b27?style=flat&logo=fastapi&logoColor=009688" alt="FastAPI" />
+      <img src="https://img.shields.io/badge/LangChain-1a1b27?style=flat&logo=langchain&logoColor=ffffff" alt="LangChain" />
+      <img src="https://img.shields.io/badge/LangSmith-1a1b27?style=flat&logo=langchain&logoColor=00D2BA" alt="LangSmith" />
+      <img src="https://img.shields.io/badge/Snowflake-1a1b27?style=flat&logo=snowflake&logoColor=29B5E8" alt="Snowflake" />
+      <img src="https://img.shields.io/badge/ChromaDB-1a1b27?style=flat&logoColor=white" alt="ChromaDB" />
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/SatyamAnilkumarMishra/ClaimSense"><strong>ClaimSense</strong></a><br>
       Automated insurance claim processing on Databricks &amp; LangGraph that verifies policy citations against contracts before replying.<br><br>
-      <code>Python</code> <code>Databricks</code> <code>LangGraph</code> <code>FastAPI</code>
+      <img src="https://img.shields.io/badge/Python-1a1b27?style=flat&logo=python&logoColor=3776AB" alt="Python" />
+      <img src="https://img.shields.io/badge/Databricks-1a1b27?style=flat&logo=databricks&logoColor=FF3621" alt="Databricks" />
+      <img src="https://img.shields.io/badge/LangGraph-1a1b27?style=flat&logo=langchain&logoColor=00D2BA" alt="LangGraph" />
+      <img src="https://img.shields.io/badge/FastAPI-1a1b27?style=flat&logo=fastapi&logoColor=009688" alt="FastAPI" />
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/SatyamAnilkumarMishra/llm-eval-harness"><strong>llm-eval-harness</strong></a><br>
       Evaluation runner for benchmarking LLMs across datasets, scoring accuracy, and tracking latency.<br><br>
-      <code>Python</code> <code>Pytest</code> <code>REST APIs</code>
+      <img src="https://img.shields.io/badge/Python-1a1b27?style=flat&logo=python&logoColor=3776AB" alt="Python" />
+      <img src="https://img.shields.io/badge/Pytest-1a1b27?style=flat&logo=pytest&logoColor=0A9EDC" alt="Pytest" />
+      <img src="https://img.shields.io/badge/REST_APIs-1a1b27?style=flat&logo=fastapi&logoColor=00D2BA" alt="REST APIs" />
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/SatyamAnilkumarMishra/mcp"><strong>eval-harness-mcp</strong></a><br>
       Model Context Protocol (MCP) server built from scratch using only Python's standard library and raw JSON-RPC 2.0 over stdio.<br><br>
-      <code>Python Stdlib</code> <code>JSON-RPC 2.0</code>
+      <img src="https://img.shields.io/badge/Python_Stdlib-1a1b27?style=flat&logo=python&logoColor=3776AB" alt="Python Stdlib" />
+      <img src="https://img.shields.io/badge/JSON--RPC_2.0-1a1b27?style=flat&logo=json&logoColor=00D2BA" alt="JSON-RPC 2.0" />
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/SatyamAnilkumarMishra/lustre-cli"><strong>lustre-cli</strong></a><br>
       CLI tool that automates iSCSI SAN setup, Lustre distributed filesystem deployment, I/O benchmarks, and fault testing on Linux.<br><br>
-      <code>Python</code> <code>Lustre</code> <code>iSCSI</code> <code>Linux</code>
+      <img src="https://img.shields.io/badge/Python-1a1b27?style=flat&logo=python&logoColor=3776AB" alt="Python" />
+      <img src="https://img.shields.io/badge/Linux-1a1b27?style=flat&logo=linux&logoColor=FCC624" alt="Linux" />
+      <img src="https://img.shields.io/badge/Lustre_%26_iSCSI-1a1b27?style=flat&logo=linuxcontainers&logoColor=00D2BA" alt="Lustre & iSCSI" />
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/SatyamAnilkumarMishra/resilient-file-storage"><strong>resilient-file-storage</strong></a><br>
       Distributed file storage prototype with file chunking, multi-node replication, and automatic failover.<br><br>
-      <code>Node.js</code> <code>Distributed Storage</code>
+      <img src="https://img.shields.io/badge/Node.js-1a1b27?style=flat&logo=nodedotjs&logoColor=339933" alt="Node.js" />
+      <img src="https://img.shields.io/badge/Distributed_Storage-1a1b27?style=flat&logo=files&logoColor=00D2BA" alt="Distributed Storage" />
     </td>
   </tr>
 </table>
