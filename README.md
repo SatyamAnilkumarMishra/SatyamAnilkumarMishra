@@ -53,39 +53,47 @@
 
 <table align="center" width="100%">
   <tr>
-    <td width="50%" align="center">
-      <a href="https://github.com/SatyamAnilkumarMishra/career-advisor">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=SatyamAnilkumarMishra&repo=career-advisor&theme=tokyonight&hide_border=true&title_color=00D2BA" alt="career-advisor card" />
-      </a>
+    <td width="50%" valign="top">
+      <a href="https://github.com/SatyamAnilkumarMishra/career-advisor"><strong>📁 Career Advisor</strong></a><br>
+      AI career-intelligence platform with RAG (ChromaDB), ATS resume parsing, roadmaps, and an embedded MCP server.<br><br>
+      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+      <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
+      <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" />
     </td>
-    <td width="50%" align="center">
-      <a href="https://github.com/SatyamAnilkumarMishra/ClaimSense">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=SatyamAnilkumarMishra&repo=ClaimSense&theme=tokyonight&hide_border=true&title_color=00D2BA" alt="ClaimSense card" />
-      </a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" align="center">
-      <a href="https://github.com/SatyamAnilkumarMishra/llm-eval-harness">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=SatyamAnilkumarMishra&repo=llm-eval-harness&theme=tokyonight&hide_border=true&title_color=00D2BA" alt="llm-eval-harness card" />
-      </a>
-    </td>
-    <td width="50%" align="center">
-      <a href="https://github.com/SatyamAnilkumarMishra/mcp">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=SatyamAnilkumarMishra&repo=mcp&theme=tokyonight&hide_border=true&title_color=00D2BA" alt="mcp card" />
-      </a>
+    <td width="50%" valign="top">
+      <a href="https://github.com/SatyamAnilkumarMishra/ClaimSense"><strong>📁 ClaimSense</strong></a><br>
+      Automated insurance claim adjudication on Databricks &amp; LangGraph with deterministic citation verification.<br><br>
+      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+      <img src="https://img.shields.io/badge/Databricks-FF3621?style=flat-square&logo=databricks&logoColor=white" />
+      <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square" />
     </td>
   </tr>
   <tr>
-    <td width="50%" align="center">
-      <a href="https://github.com/SatyamAnilkumarMishra/lustre-cli">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=SatyamAnilkumarMishra&repo=lustre-cli&theme=tokyonight&hide_border=true&title_color=00D2BA" alt="lustre-cli card" />
-      </a>
+    <td width="50%" valign="top">
+      <a href="https://github.com/SatyamAnilkumarMishra/llm-eval-harness"><strong>📁 llm-eval-harness</strong></a><br>
+      Extensible LLM evaluation and benchmarking framework with multi-model scoring and latency tracking.<br><br>
+      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+      <img src="https://img.shields.io/badge/Pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white" />
     </td>
-    <td width="50%" align="center">
-      <a href="https://github.com/SatyamAnilkumarMishra/resilient-file-storage">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=SatyamAnilkumarMishra&repo=resilient-file-storage&theme=tokyonight&hide_border=true&title_color=00D2BA" alt="resilient-file-storage card" />
-      </a>
+    <td width="50%" valign="top">
+      <a href="https://github.com/SatyamAnilkumarMishra/mcp"><strong>📁 eval-harness-mcp</strong></a><br>
+      Zero-dependency Model Context Protocol (MCP) server built in vanilla Python using raw JSON-RPC 2.0 over stdio.<br><br>
+      <img src="https://img.shields.io/badge/Python_Stdlib-3776AB?style=flat-square&logo=python&logoColor=white" />
+      <img src="https://img.shields.io/badge/JSON--RPC_2.0-00D2BA?style=flat-square" />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/SatyamAnilkumarMishra/lustre-cli"><strong>📁 lustre-cli</strong></a><br>
+      Python CLI engine for automated iSCSI SAN provisioning, Lustre distributed filesystem deployment, and benchmarking.<br><br>
+      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+      <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" />
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/SatyamAnilkumarMishra/resilient-file-storage"><strong>📁 resilient-file-storage</strong></a><br>
+      Fault-tolerant distributed file storage prototype with chunking, replication, and automated node failover.<br><br>
+      <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" />
+      <img src="https://img.shields.io/badge/Distributed_Systems-0A1128?style=flat-square" />
     </td>
   </tr>
 </table>
@@ -126,8 +134,12 @@
 ## 📊 Analytics & Contribution Metrics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=SatyamAnilkumarMishra&show_icons=true&theme=tokyonight&hide_border=true&title_color=00D2BA&icon_color=00D2BA" alt="Satyam's GitHub Stats" />&nbsp;
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SatyamAnilkumarMishra&layout=compact&theme=tokyonight&hide_border=true&title_color=00D2BA" alt="Top Languages" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=SatyamAnilkumarMishra&theme=tokyo_night" alt="Satyam's GitHub Stats" />&nbsp;
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=SatyamAnilkumarMishra&theme=tokyo_night" alt="Top Languages" />
+</p>
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=SatyamAnilkumarMishra&theme=tokyo_night" alt="Contribution Summary" />
 </p>
 
 <p align="center">
