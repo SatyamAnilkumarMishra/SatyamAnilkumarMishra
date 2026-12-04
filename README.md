@@ -54,7 +54,6 @@
       <img src="https://img.shields.io/badge/FastAPI-1a1b27?style=flat&logo=fastapi&logoColor=009688" alt="FastAPI" />
       <img src="https://img.shields.io/badge/LangChain-1a1b27?style=flat&logo=langchain&logoColor=ffffff" alt="LangChain" />
       <img src="https://img.shields.io/badge/LangSmith-1a1b27?style=flat&logo=langchain&logoColor=00D2BA" alt="LangSmith" />
-      <img src="https://img.shields.io/badge/Snowflake-1a1b27?style=flat&logo=snowflake&logoColor=29B5E8" alt="Snowflake" />
       <img src="https://img.shields.io/badge/ChromaDB-1a1b27?style=flat&logoColor=white" alt="ChromaDB" />
     </td>
     <td width="50%" valign="top">
@@ -62,6 +61,7 @@
       Automated insurance claim processing on Databricks &amp; LangGraph that verifies policy citations against contracts before replying.<br><br>
       <img src="https://img.shields.io/badge/Python-1a1b27?style=flat&logo=python&logoColor=3776AB" alt="Python" />
       <img src="https://img.shields.io/badge/Databricks-1a1b27?style=flat&logo=databricks&logoColor=FF3621" alt="Databricks" />
+      <img src="https://img.shields.io/badge/Snowflake-1a1b27?style=flat&logo=snowflake&logoColor=29B5E8" alt="Snowflake" />
       <img src="https://img.shields.io/badge/LangGraph-1a1b27?style=flat&logo=langchain&logoColor=00D2BA" alt="LangGraph" />
       <img src="https://img.shields.io/badge/FastAPI-1a1b27?style=flat&logo=fastapi&logoColor=009688" alt="FastAPI" />
     </td>
