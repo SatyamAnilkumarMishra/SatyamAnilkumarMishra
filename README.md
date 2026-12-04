@@ -3,6 +3,10 @@
 </p>
 
 <p align="center">
+  <img src="./assets/voice-wave.svg" alt="Animated voice waveform" />
+</p>
+
+<p align="center">
   <a href="https://github.com/SatyamAnilkumarMishra/samportfolio" target="_blank">
     <img src="https://img.shields.io/badge/Portfolio-00D2BA?style=for-the-badge&logo=react&logoColor=0A1128" alt="Portfolio"/>
   </a>
