@@ -27,7 +27,7 @@
 ### Tech Stack
 
 - **Languages:** Python, C++, SQL, JavaScript, TypeScript, Bash
-- **Backend & AI:** FastAPI, Model Context Protocol (MCP), LangGraph, LangChain, LangSmith, Evaluation Harnesses, ChromaDB, Pydantic, Pytest
+- **Backend & AI:** FastAPI, Model Context Protocol (MCP), LangGraph, LangChain, LangSmith, Hugging Face, Evaluation Harnesses, ChromaDB, Pydantic, Pytest
 - **Data & Storage:** Databricks, Snowflake, Delta Lake, PySpark, PostgreSQL, MongoDB, Redis, Lustre FS, iSCSI
 - **Tools:** Linux, Git, GitHub Actions, Docker, Next.js, React, Streamlit
 
@@ -37,6 +37,7 @@
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="32" alt="python" />&nbsp;&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" height="32" alt="c++" />&nbsp;&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg" height="32" alt="fastapi" />&nbsp;&nbsp;&nbsp;
+  <img src="https://huggingface.co/front/assets/huggingface_logo-noborder.svg" height="32" alt="huggingface" />&nbsp;&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="32" alt="javascript" />&nbsp;&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="32" alt="typescript" />&nbsp;&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="32" alt="postgresql" />&nbsp;&nbsp;&nbsp;
@@ -58,6 +59,7 @@
       <img src="https://img.shields.io/badge/FastAPI-1a1b27?style=flat&logo=fastapi&logoColor=009688" alt="FastAPI" />
       <img src="https://img.shields.io/badge/LangChain-1a1b27?style=flat&logo=langchain&logoColor=ffffff" alt="LangChain" />
       <img src="https://img.shields.io/badge/LangSmith-1a1b27?style=flat&logo=langchain&logoColor=00D2BA" alt="LangSmith" />
+      <img src="https://img.shields.io/badge/Hugging_Face-1a1b27?style=flat&logo=huggingface&logoColor=FFD21E" alt="Hugging Face" />
       <img src="https://img.shields.io/badge/ChromaDB-1a1b27?style=flat&logoColor=white" alt="ChromaDB" />
     </td>
     <td width="50%" valign="top">
